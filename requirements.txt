@@ -1,0 +1,5 @@
+ortools
+pydantic
+pytest
+rich
+ruff

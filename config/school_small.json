@@ -1,0 +1,162 @@
+{
+  "school": {
+    "name": "Demo School",
+    "working_days": ["MON", "TUE", "WED", "THU", "FRI"],
+    "periods_per_day": 6
+  },
+
+  "sections": [
+    {
+      "id": "5A",
+      "class_name": "5",
+      "student_count": 30
+    },
+    {
+      "id": "5B",
+      "class_name": "5",
+      "student_count": 28
+    },
+    {
+      "id": "6A",
+      "class_name": "6",
+      "student_count": 32
+    },
+    {
+      "id": "6B",
+      "class_name": "6",
+      "student_count": 31
+    }
+  ],
+
+  "subjects": [
+    {
+      "id": "MATH",
+      "name": "Mathematics"
+    },
+    {
+      "id": "ENG",
+      "name": "English"
+    },
+    {
+      "id": "SCI",
+      "name": "Science"
+    },
+    {
+      "id": "HIN",
+      "name": "Hindi"
+    }
+  ],
+
+  "teachers": [
+    {
+      "id": "T001",
+      "name": "Rahul Sharma",
+      "subjects": ["MATH"],
+      "sections": ["5A", "5B"]
+    },
+    {
+      "id": "T002",
+      "name": "Priya Singh",
+      "subjects": ["ENG"],
+      "sections": ["5A", "5B", "6A", "6B"]
+    },
+    {
+      "id": "T003",
+      "name": "Amit Kumar",
+      "subjects": ["SCI"],
+      "sections": ["5A", "5B", "6A", "6B"]
+    },
+    {
+      "id": "T004",
+      "name": "Neha Das",
+      "subjects": ["HIN"],
+      "sections": ["5A", "5B", "6A", "6B"]
+    }
+  ],
+
+  "requirements": [
+    {
+      "section": "5A",
+      "subject": "MATH",
+      "periods_per_week": 5
+    },
+    {
+      "section": "5A",
+      "subject": "ENG",
+      "periods_per_week": 5
+    },
+    {
+      "section": "5A",
+      "subject": "SCI",
+      "periods_per_week": 4
+    },
+    {
+      "section": "5A",
+      "subject": "HIN",
+      "periods_per_week": 4
+    },
+
+    {
+      "section": "5B",
+      "subject": "MATH",
+      "periods_per_week": 5
+    },
+    {
+      "section": "5B",
+      "subject": "ENG",
+      "periods_per_week": 5
+    },
+    {
+      "section": "5B",
+      "subject": "SCI",
+      "periods_per_week": 4
+    },
+    {
+      "section": "5B",
+      "subject": "HIN",
+      "periods_per_week": 4
+    },
+
+    {
+      "section": "6A",
+      "subject": "MATH",
+      "periods_per_week": 5
+    },
+    {
+      "section": "6A",
+      "subject": "ENG",
+      "periods_per_week": 5
+    },
+    {
+      "section": "6A",
+      "subject": "SCI",
+      "periods_per_week": 4
+    },
+    {
+      "section": "6A",
+      "subject": "HIN",
+      "periods_per_week": 4
+    },
+
+    {
+      "section": "6B",
+      "subject": "MATH",
+      "periods_per_week": 5
+    },
+    {
+      "section": "6B",
+      "subject": "ENG",
+      "periods_per_week": 5
+    },
+    {
+      "section": "6B",
+      "subject": "SCI",
+      "periods_per_week": 4
+    },
+    {
+      "section": "6B",
+      "subject": "HIN",
+      "periods_per_week": 4
+    }
+  ]
+}
